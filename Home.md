@@ -12,7 +12,8 @@ Welcome to the 7376212AL108 microservices_using_go_lang!
 ![image](https://github.com/dhakshin369/7376212AL108/assets/96608712/762816c5-c072-4ba9-8cf9-5e9552f9f1eb)
 2.your name
 ![image](https://github.com/dhakshin369/7376212AL108/assets/96608712/850509b5-f8c7-4a9e-8b34-e0eccad3679d)
-3. roll no.
+
+3. register no.
 ![image](https://github.com/dhakshin369/7376212AL108/assets/96608712/271502c4-4751-41c0-b98d-e56e92df9628)
 
 
