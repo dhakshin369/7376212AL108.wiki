@@ -8,3 +8,6 @@ Welcome to the 7376212AL108 microservices_using_go_lang!
 ![postman](https://github.com/dhakshin369/7376212AL108/assets/96608712/bab65868-09c2-482c-8e15-b0ffde2ea986)
 * Installed Docker desktop
 ![docker](https://github.com/dhakshin369/7376212AL108/assets/96608712/0dc5f08d-e99f-4d2d-a8c0-057d513dd805)
+* hello world
+![image](https://github.com/dhakshin369/7376212AL108/assets/96608712/762816c5-c072-4ba9-8cf9-5e9552f9f1eb)
+
