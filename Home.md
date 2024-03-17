@@ -16,13 +16,11 @@ Welcome to the 7376212AL108 microservices_using_go_lang!
 
  3. register no.
 ![image](https://github.com/dhakshin369/7376212AL108/assets/96608712/271502c4-4751-41c0-b98d-e56e92df9628)
- 
 
-  4. dept
+    4. dept
 ![image](https://github.com/dhakshin369/7376212AL108/assets/96608712/3e067bde-eebd-4902-b45a-b58790b1b920)
 
-
-  5. color
+    5. color
 ![image](https://github.com/dhakshin369/7376212AL108/assets/96608712/735ebf12-3ce8-4d2f-b68e-0e7c08524a1f)
 
 
