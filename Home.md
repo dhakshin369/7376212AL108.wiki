@@ -35,6 +35,7 @@ Welcome to the 7376212AL108 microservices_using_go_lang!
 ![ftgdg](https://github.com/dhakshin369/7376212AL108/assets/96608712/b5cc3016-38c6-4759-80f1-68b233098f39)
 
 7)pushed everything to github
+![image](https://github.com/dhakshin369/7376212AL108/assets/96608712/b0e200bc-501e-4ec1-8119-8e8935d63eaa)
 
 
 
