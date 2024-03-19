@@ -29,7 +29,12 @@ Welcome to the 7376212AL108 microservices_using_go_lang!
     5. color
 ![image](https://github.com/dhakshin369/7376212AL108/assets/96608712/735ebf12-3ce8-4d2f-b68e-0e7c08524a1f)
 
-   6]Built Docker image
+
+6)Built Docker image & pushed it to dockerhub
+![dhaik1-overlay](https://github.com/dhakshin369/7376212AL108/assets/96608712/f3019fdb-b83b-4666-9c7f-312f7524c343)
+![image](https://github.com/dhakshin369/7376212AL108/assets/96608712/d8eb6639-dd23-44ff-910a-9be863b04169)
+
+
 
 
 
