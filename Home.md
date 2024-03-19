@@ -32,11 +32,9 @@ Welcome to the 7376212AL108 microservices_using_go_lang!
 
 6)Built Docker image & pushed it to dockerhub
 ![dhaik1-overlay](https://github.com/dhakshin369/7376212AL108/assets/96608712/f3019fdb-b83b-4666-9c7f-312f7524c343)
-![image](https://github.com/dhakshin369/7376212AL108/assets/96608712/37999e5a-7a43-434c-afdd-aa4f06f3a19f)
+![ftgdg](https://github.com/dhakshin369/7376212AL108/assets/96608712/b5cc3016-38c6-4759-80f1-68b233098f39)
 
-
-
-
+7)pushed everything to github
 
 
 
