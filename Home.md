@@ -2,10 +2,9 @@ Welcome to the 7376212AL108 microservices_using_go_lang!
 **17.03.2024**
   DAY-1
 * Installed go extension in VScode
-*I'm, uploading an image below;
 ![go](https://github.com/dhakshin369/7376212AL108/assets/96608712/811402a2-e478-43fd-87b0-00dd042f8fb5)
 *installed postman
-![postman](https://github.com/dhakshin369/7376212AL108/assets/96608712/bab65868-09c2-482c-8e15-b0ffde2ea986)
+![image](https://github.com/dhakshin369/7376212AL108/assets/96608712/d9f3925f-4351-4572-8bee-5b020f44b861)
 * Installed Docker desktop
 ![docker](https://github.com/dhakshin369/7376212AL108/assets/96608712/0dc5f08d-e99f-4d2d-a8c0-057d513dd805)
 * Creating http server and updating endpoints[1.hello world]
@@ -22,5 +21,10 @@ Welcome to the 7376212AL108 microservices_using_go_lang!
 
     5. color
 ![image](https://github.com/dhakshin369/7376212AL108/assets/96608712/735ebf12-3ce8-4d2f-b68e-0e7c08524a1f)
+
+   * Built Docker image
+![image](https://github.com/dhakshin369/7376212AL108/assets/96608712/3c1a9181-eab8-4f1c-acd3-75b1c20e540a)
+
+
 
 
